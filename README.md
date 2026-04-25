@@ -1,39 +1,40 @@
 # 🎬 Movie Gold - Full Stack Application
 
-Movie Gold je moderna Full Stack web aplikacija za pregled baze filmova, gledanje trailera i ostavljanje recenzija. Projekat je kreiran kao demonstracija povezivanja Java Spring Boot backend servisa sa React frontendom, koristeći MongoDB Atlas kao bazu podataka.
+Movie Gold is a modern Full-Stack web application designed for browsing a movie database, viewing trailers, and submitting user reviews. This project serves as a demonstration of integrating a Java Spring Boot backend with a React frontend, utilizing MongoDB Atlas as the cloud database provider.
 
 ---
 
-## 🚀 Tehnologije
+## 🚀 Tech Stack
 
 ### Backend
-- **Java 17** - **Spring Boot 3** (Data MongoDB, Web)
-- **MongoDB Atlas** (Cloud NoSQL baza)
-- **Maven** (Dependency management)
+- **Java 17** - Core programming language.
+- **Spring Boot 3** - Framework for building the REST API (Spring Data MongoDB, Spring Web).
+- **MongoDB Atlas** - Cloud-based NoSQL database.
+- **Maven** - Dependency management and build tool.
 
 ### Frontend
-- **React.js** (Hooks, Functional Components)
-- **Axios** (HTTP klijent)
-- **React Bootstrap** (UI komponente)
-- **React Player** (YouTube integracija)
+- **React.js** - Functional components and Hooks for a dynamic UI.
+- **Axios** - Handling asynchronous HTTP requests to the backend.
+- **React Bootstrap** - Responsive UI components and styling.
+- **React Player** - Integration for YouTube trailer playback.
 
 ---
 
-## ✨ Ključne funkcionalnosti
+## ✨ Key Features
 
-- ✅ **Carousel prikaz:** Dinamičan prikaz najnovijih filmova na početnoj strani.
-- ✅ **Trailer modal:** Mogućnost gledanja trailera direktno iz aplikacije preko YouTube ID-a.
-- ✅ **Sistem recenzija:** Korisnici mogu da ostave svoje mišljenje o filmu, koje se u realnom vremenu čuva i prikazuje.
-- ✅ **CORS bezbednost:** Potpuno konfigurisan backend za bezbednu komunikaciju sa frontend klijentom.
-- ✅ **Clean Code:** Jasno razdvojena logika aplikacije u `backend` i `frontend` foldere.
+- ✅ **Dynamic Movie Carousel:** A visually engaging home page displaying trending movies.
+- ✅ **Trailer Integration:** Users can watch official trailers directly within the app via YouTube IDs.
+- ✅ **Real-time Review System:** Allows users to submit reviews which are persisted in MongoDB and updated instantly.
+- ✅ **CORS Configuration:** Fully configured backend for secure cross-origin communication between the frontend (port 3000) and backend (port 8080).
+- ✅ **Clean Monorepo Architecture:** Clearly separated `backend` and `frontend` directories for better maintainability.
 
 ---
 
-## 🛠️ Instalacija i pokretanje
+## 🛠️ Installation and Setup
 
 ### 1. Backend (Spring Boot)
-1. Pozicionirajte se u `backend/` folder.
-2. Kreirajte `.env` fajl (koristite `.env.example` kao šablon) i unesite vaše MongoDB kredencijale.
-3. Pokrenite aplikaciju:
+1. Navigate to the `backend/` directory.
+2. Create a `.env` file (refer to `.env.example`) and enter your MongoDB Atlas credentials.
+3. Run the application:
    ```bash
    mvn spring-boot:run
