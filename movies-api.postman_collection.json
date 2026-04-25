@@ -1,0 +1,84 @@
+{
+  "info": {
+    "_postman_id": "128f4760-463f-4537-8256-e2ed548bf7de",
+    "name": "movies-api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "50449980",
+    "_collection_link": "https://go.postman.co/collection/50449980-128f4760-463f-4537-8256-e2ed548bf7de?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "get all movies",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/v1/movies",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "movies"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get a single movie",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/v1/movies/tt1630029",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "movies",
+            "tt1630029"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "create new review",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"reviewBody\": \"I really enjoyed the movie with my family!\",\r\n    \"imdbId\": \"tt1630029\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/v1/reviews",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "v1",
+            "reviews"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
